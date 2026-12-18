@@ -1,0 +1,38 @@
+{
+  "purpose": "T4.3 independent entry; originals unchanged",
+  "copied": {
+    "world.h": {
+      "sha256": "55c88c610a58b408390a86c4e7ed959dc59d0867bc17648a8dfbee040926c6cb",
+      "size": 4216
+    },
+    "mechanisms.h": {
+      "sha256": "0c5d48dac1dba1618ab944a9a0f668655992da69b72759f1de4b70d06fa81d7d",
+      "size": 4586
+    },
+    "f_detector.py": {
+      "sha256": "8f423b1a78b1b1450b311630c5326c0d68884a9cf1098e8a7ec3c4f6633ae323",
+      "size": 10926
+    },
+    "models/realistic_2pct.json": {
+      "sha256": "107608fa15af87c2598df58240c54299c74d1c8117909fa84e2b409a3b29fe3a",
+      "size": 340027
+    },
+    "models/overlap_4pct.json": {
+      "sha256": "b36aca240382d7471164ba634cd163591f1aa8a1f1aaca209a3dc691961d5a21",
+      "size": 340044
+    },
+    "models/stress_20pct.json": {
+      "sha256": "7243a45098e3ba2d7a35d3cec80718b4f1c5de3abf63d8660b30a51021ced09e",
+      "size": 339753
+    },
+    "tests/test_detector.py": {
+      "sha256": "3422e8eca821b43b1639e587ce028f263a278ccbd2903beb4acedab73290460b",
+      "size": 2457
+    }
+  },
+  "adapted": {
+    "legacy_policy.h": "Frozen policy.h plus virtual support/estimate seams; numerical legacy bodies unchanged. Differential validation is required.",
+    "kernel.cpp": "Frozen read, H/S/D and world loop plus independent policy type, logging and component capture; actual legacy equivalence checked by original binary.",
+    "compare_migration_decisions.py": "Frozen standard-library F driver plus new arguments/artifact manifest."
+  }
+}
